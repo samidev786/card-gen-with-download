@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Download Admit Card</h1>
+
+        <div class="form-box">
+            <input type="text" id="nameInput" placeholder="Enter Student Name">
+            <input type="number" id="rollInput" placeholder="Enter Roll Number">
+            <button id="genBtn" onclick="gen()">Generate</button>
+        </div>
+
+        <div id="sub-box" class="card-output"></div>
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+<script src="./app.js"></script>
+</body>
+
+</html>
